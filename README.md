@@ -157,6 +157,6 @@ MIT License — See [LICENSE](LICENSE) for details.
 
 ---
 
-**Author:** 2 Yuan (2元)  
+**Author:** Brandy  
 **Platform:** [OpenClaw](https://github.com/openclaw/openclaw)  
 **Registry:** [ClawHub](https://clawhub.com)

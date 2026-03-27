@@ -1,6 +1,7 @@
 ---
 name: hardware-wiki-generator
 description: 硬件产品双语文档 Wiki 生成工具。基于用户提供的硬件产品商详页、GitHub Demo 仓库、AE 测试图片，自动生成符合 Docusaurus 规范的中英文双语文档，用于 Seeed Studio、Adafruit 等硬件产品平台发布。
+author: Brandy
 
 **触发场景（满足任一即为触发）：**
 - 用户提到"写 Wiki"、"生成 Wiki"、"生成文档"
